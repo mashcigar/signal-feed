@@ -98,6 +98,26 @@
     },
     {
      "first_seen": "2026-12-22",
+     "location": "Los Angeles, CA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f"
+    },
+    {
+     "first_seen": "2026-12-22",
      "location": "Dallas\u2013Fort Worth, TX",
      "read_at": "2026-12-22T13:17:38Z",
      "remote": true,
@@ -133,48 +153,8 @@
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
-     "title": "Account Executive",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Los Angeles, CA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Account Executive",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": false,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
      "title": "Customer Success Manager",
      "url": "https://jobs.ashbyhq.com/tutor-intelligence/5918d3c0-fe80-4b19-a52d-a0ca4689e5a5"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Chicago, IL",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Enterprise Sales Director",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/ceb44924-2fed-4596-92e7-df80942486b3"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": false,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Enterprise Sales Director",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/f21e1043-b65c-46fe-a3ba-dd1ad35ec3da"
     },
     {
      "first_seen": "2026-12-22",
@@ -205,6 +185,26 @@
      "tier": "C",
      "title": "Enterprise Sales Director",
      "url": "https://jobs.ashbyhq.com/tutor-intelligence/c6c454c0-0358-4ea3-bb8d-69587ae45129"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Chicago, IL",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/ceb44924-2fed-4596-92e7-df80942486b3"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/f21e1043-b65c-46fe-a3ba-dd1ad35ec3da"
     },
     {
      "first_seen": "2026-12-22",
@@ -1049,22 +1049,22 @@
  "run": {
   "accounts": 184,
   "board_errors": 0,
-  "boards_matched": 4,
-  "boards_probed": 55,
-  "boards_review": 1,
+  "boards_matched": 0,
+  "boards_probed": 0,
+  "boards_review": 0,
   "date": "2026-12-22",
   "expired": 0,
   "filing_unreadable": 0,
-  "filings_kept": 57,
-  "form_d_listed": 652,
+  "filings_kept": 0,
+  "form_d_listed": 0,
   "held": 4,
   "indexes_missing": 0,
   "leads": 3,
   "offline": false,
   "roles_closed": 0,
-  "roles_opened": 67,
-  "skipped_fund_name": 374,
-  "skipped_industry": 215,
+  "roles_opened": 0,
+  "skipped_fund_name": 0,
+  "skipped_industry": 0,
   "watching": 7
  },
  "watching": [
