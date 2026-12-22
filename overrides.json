@@ -1,0 +1,3 @@
+{
+ "_how": "A person's rulings on held matches, keyed by SEC CIK number. Confirm a board with {\"ats\": \"greenhouse\", \"slug\": \"acme\"}. Reject every board for a filer with \"reject\"."
+}

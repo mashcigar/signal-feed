@@ -1,0 +1,32 @@
+name: daily feed
+on:
+  schedule:
+    - cron: "23 11 * * *"   # 11:23 UTC, after the SEC has published the previous day's index
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: unit tests
+        run: python3 test_feed.py
+      - name: read the sources and rebuild the feed
+        if: github.event_name != 'push'
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python3 feed.py
+      - name: commit what changed
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "signal-feed"
+          git config user.email "signal-feed@users.noreply.github.com"
+          git add state docs
+          git diff --cached --quiet || git commit -m "feed $(date -u +%F)"
+          git push
