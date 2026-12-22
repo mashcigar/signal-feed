@@ -1,0 +1,1721 @@
+{
+ "leads": [
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 80,
+    "evidence": [
+     "+50 board name 'tutor-intelligence' is the whole issuer name",
+     "+20 a role is located in Watertown, the city on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "tutor-intelligence",
+    "url": "https://jobs.ashbyhq.com/tutor-intelligence"
+   },
+   "cik": "1893758",
+   "company": "Tutor Intelligence, Inc.",
+   "filing": {
+    "accession": "0001893758-26-000002",
+    "fields": {
+     "amount_offered": {
+      "text": "78999949",
+      "value": 78999949
+     },
+     "amount_sold": {
+      "text": "78999949",
+      "value": 78999949
+     },
+     "city": {
+      "text": "Watertown",
+      "value": "Watertown"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-09-04",
+      "value": "2026-09-04"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Tutor Intelligence, Inc.",
+      "value": "Tutor Intelligence, Inc."
+     },
+     "state": {
+      "text": "MA",
+      "value": "MA"
+     }
+    },
+    "filed": "2026-12-21",
+    "read_at": "2026-12-22T13:15:30Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 40,
+     "why": "best open role is tier A: GTM Engineer/Builder"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 25,
+     "why": "Form D filed 1 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 15,
+     "why": "$78,999,949 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 8,
+     "why": "board match scored 80 of 100"
+    }
+   ],
+   "raised": 78999949,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "A",
+     "title": "GTM Engineer/Builder",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/7e5b1747-355c-42a2-b7e5-a3bfca912c21"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Dallas\u2013Fort Worth, TX",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/917d6418-9336-44e3-bff1-40daa924ab82"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Atlanta, GA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/97d328af-683f-43fd-81a1-2eec8cfe6da0"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Chicago, IL",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/bf949eaf-146c-4356-832a-25901f127167"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Los Angeles, CA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Customer Success Manager",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/5918d3c0-fe80-4b19-a52d-a0ca4689e5a5"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Chicago, IL",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/ceb44924-2fed-4596-92e7-df80942486b3"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/f21e1043-b65c-46fe-a3ba-dd1ad35ec3da"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Los Angeles, CA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/201b48dc-8a4e-4b5b-bf6b-e358d67ece95"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Dallas\u2013Fort Worth, TX",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/437dbc78-2554-4ed9-a2d6-2d57524410ef"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Atlanta, GA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/c6c454c0-0358-4ea3-bb8d-69587ae45129"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Head of Marketing",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/a28dfe3a-0f8d-40ea-b502-1c22e97be1ed"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Robotics Product Marketing Lead",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/3690432c-6da0-425a-ba48-17c49495929e"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Atlanta, GA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Sales Development Representative",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/b71c0740-cab6-4ba2-8047-f47f66495c94"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Sales Development Representative (SDR)",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/279ac3d2-c074-4770-a56a-feee7e80288b"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Senior Customer Success Manager",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/ed865711-1689-4710-9f3f-a91334c916ad"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-22T13:17:38Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Strategic Growth Lead",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/7db52092-04ec-49f7-9859-97fab9f1926b"
+    }
+   ],
+   "score": 88
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 70,
+    "evidence": [
+     "+50 board name 'forus' is the whole issuer name",
+     "+20 a role is located in NEW YORK, the city on the filing"
+    ],
+    "name": null,
+    "slug": "forus",
+    "url": "https://jobs.ashbyhq.com/forus"
+   },
+   "cik": "2169092",
+   "company": "Forus Inc.",
+   "filing": {
+    "accession": "0002169092-26-000001",
+    "fields": {
+     "amount_offered": {
+      "text": "176623286",
+      "value": 176623286
+     },
+     "amount_sold": {
+      "text": "176623286",
+      "value": 176623286
+     },
+     "city": {
+      "text": "NEW YORK",
+      "value": "NEW YORK"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-08-10",
+      "value": "2026-08-10"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Forus Inc.",
+      "value": "Forus Inc."
+     },
+     "state": {
+      "text": "NY",
+      "value": "NY"
+     }
+    },
+    "filed": "2026-12-16",
+    "read_at": "2026-12-22T13:07:47Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2169092/000216909226000001/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2169092/000216909226000001/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 40,
+     "why": "best open role is tier A: GTM Strategy & Revenue Operations"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 23,
+     "why": "Form D filed 6 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 15,
+     "why": "$176,623,286 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 7,
+     "why": "board match scored 70 of 100"
+    }
+   ],
+   "raised": 176623286,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "A",
+     "title": "GTM Strategy & Revenue Operations",
+     "url": "https://jobs.ashbyhq.com/forus/3d9521dc-7f31-43d9-ac9a-4e875aa04720"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "A",
+     "title": "Revenue Operations Lead",
+     "url": "https://jobs.ashbyhq.com/forus/da78b362-5961-40a5-b21e-86958dd199ef"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "A",
+     "title": "Strategic Finance Business Partner - GTM",
+     "url": "https://jobs.ashbyhq.com/forus/0638b0dd-4273-483e-9f4b-013134d30aea"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/forus/67935747-2a73-46cb-8449-b170eb1fb0d4"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Business Development Manager",
+     "url": "https://jobs.ashbyhq.com/forus/53810776-c6c5-416d-baa8-3193c01fa466"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Business Development Representative",
+     "url": "https://jobs.ashbyhq.com/forus/0cb5a0db-69be-414a-b50d-d998749db3c1"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Clinical Partnerships Lead (Medical Director)",
+     "url": "https://jobs.ashbyhq.com/forus/eab09939-a343-4b2f-9428-63c51722e8cd"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Customer Marketing & Content Lead",
+     "url": "https://jobs.ashbyhq.com/forus/00cd4808-6d1d-46de-a9ce-5f0b407853bd"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Customer Success Manager",
+     "url": "https://jobs.ashbyhq.com/forus/a1160be4-ef4e-4c2a-8761-0f4813772e15"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Enterprise Account Executive",
+     "url": "https://jobs.ashbyhq.com/forus/25d44c17-cc50-4e57-84e8-0094d7e88ee5"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Event & Field Marketing Lead",
+     "url": "https://jobs.ashbyhq.com/forus/04f58877-1901-4565-ba48-9f410f4e0f05"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Health System Sales Lead",
+     "url": "https://jobs.ashbyhq.com/forus/b6ce7e81-8527-417a-bb8c-90d65dca4fcf"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Product Marketing Lead",
+     "url": "https://jobs.ashbyhq.com/forus/04b68d30-df59-47b2-9b5c-48c049216687"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Provider Growth GM",
+     "url": "https://jobs.ashbyhq.com/forus/537853d3-3103-45e4-af99-45daf0cedcf6"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Provider Strategy & Partnerships",
+     "url": "https://jobs.ashbyhq.com/forus/27b97f1d-bf9a-4129-bf15-81aae337765b"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Sales Manager, Provider Growth",
+     "url": "https://jobs.ashbyhq.com/forus/30f45642-561a-4996-96f3-87733c245db1"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Software Engineer, Provider Growth",
+     "url": "https://jobs.ashbyhq.com/forus/8342be01-9ce2-4b20-b4b4-196b80dcd42e"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "New York office",
+     "read_at": "2026-12-22T13:13:07Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
+     "tier": "C",
+     "title": "Strategic Partnerships Lead",
+     "url": "https://jobs.ashbyhq.com/forus/987bb1cf-4c45-4965-90c4-c85a441740cf"
+    }
+   ],
+   "score": 85
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 80,
+    "evidence": [
+     "+50 board name 'code-metal' is the whole issuer name",
+     "+20 a role is located in BOSTON, the city on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "code-metal",
+    "url": "https://jobs.ashbyhq.com/code-metal"
+   },
+   "cik": "2001452",
+   "company": "Code Metal, Inc.",
+   "filing": {
+    "accession": "0002001452-26-000003",
+    "fields": {
+     "amount_offered": {
+      "text": "75000000",
+      "value": 75000000
+     },
+     "amount_sold": {
+      "text": "64700000",
+      "value": 64700000
+     },
+     "city": {
+      "text": "BOSTON",
+      "value": "BOSTON"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-06",
+      "value": "2026-11-06"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Code Metal, Inc.",
+      "value": "Code Metal, Inc."
+     },
+     "state": {
+      "text": "MA",
+      "value": "MA"
+     }
+    },
+    "filed": "2026-12-21",
+    "read_at": "2026-12-22T13:15:08Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2001452/000200145226000003/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2001452/000200145226000003/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 25,
+     "why": "best open role is tier B: Forward Deployed Engineer, Modeling & Simulation"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 25,
+     "why": "Form D filed 1 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 15,
+     "why": "$64,700,000 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 10,
+     "why": "Principal Solutions Architect is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 8,
+     "why": "board match scored 80 of 100"
+    }
+   ],
+   "raised": 64700000,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "Virginia",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Forward Deployed Engineer, Modeling & Simulation",
+     "url": "https://jobs.ashbyhq.com/code-metal/e859f56c-6033-4568-8a39-1a09b0fe3503"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "San Francisco Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Principal Solutions Architect",
+     "url": "https://jobs.ashbyhq.com/code-metal/c657821e-cde8-4355-9440-b0b252886b13"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Boston Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Senior Forward Deployed Engineer",
+     "url": "https://jobs.ashbyhq.com/code-metal/0ec68c93-f625-4d6f-b489-c483550c0158"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "San Francisco Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Senior Solutions Architect",
+     "url": "https://jobs.ashbyhq.com/code-metal/63ba3ce6-7169-46dc-a0b0-d099131abc7c"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Boston Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Senior Solutions Engineer",
+     "url": "https://jobs.ashbyhq.com/code-metal/fc471444-dfef-43df-95a8-ad55d3240a2a"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Detroit, MI",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Solutions Engineer, Automotive",
+     "url": "https://jobs.ashbyhq.com/code-metal/5752bf59-4fc0-4fd6-be72-ac9bae29e5e0"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Boston Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Staff Forward Deployed Engineer",
+     "url": "https://jobs.ashbyhq.com/code-metal/a6492a6d-6fcf-4d72-a29e-4c6b3b610056"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "San Francisco Hub",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Staff of Solutions Architect",
+     "url": "https://jobs.ashbyhq.com/code-metal/019d9f32-7818-401a-a8d5-8fd6ea4a77f0"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Advanced RF Growth Lead",
+     "url": "https://jobs.ashbyhq.com/code-metal/9c345df1-fa33-441c-a809-1d6b92707fd0"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Washington DC Office",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Director of Growth - Government",
+     "url": "https://jobs.ashbyhq.com/code-metal/5a0deb24-5f48-49a9-b10d-9964ef90f637"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Washington DC Office",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Director of Growth - Intelligence Community",
+     "url": "https://jobs.ashbyhq.com/code-metal/e1c2a095-3219-41be-aa80-d3909244d1a6"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Washington DC Office",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Director of Growth - USMC",
+     "url": "https://jobs.ashbyhq.com/code-metal/a3aacda4-c920-44e3-b609-af7bde574704"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "EVP of Enterprise Sales",
+     "url": "https://jobs.ashbyhq.com/code-metal/f49423d9-0d76-4fa7-a083-9fa166018e3c"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Enterprise Account Executive, Defense",
+     "url": "https://jobs.ashbyhq.com/code-metal/340da1fb-0098-4c01-99f7-1415237d2f06"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Enterprise Account Executive, Financial Services",
+     "url": "https://jobs.ashbyhq.com/code-metal/7ac6cf7b-8296-47e7-9a42-742b8b46af76"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Enterprise Account Executive, Industrial",
+     "url": "https://jobs.ashbyhq.com/code-metal/ced056fe-3e6e-4030-9154-60f00f7d0a1c"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Enterprise Account Executive, Medical Devices",
+     "url": "https://jobs.ashbyhq.com/code-metal/f7be6e20-d0df-4f53-89b9-709b98731dcc"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Remote",
+     "read_at": "2026-12-22T13:16:45Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "C",
+     "title": "Enterprise Account Executive, Networking and Semiconductors",
+     "url": "https://jobs.ashbyhq.com/code-metal/6f27b46b-b806-41bf-82a6-23fbb5369fa2"
+    }
+   ],
+   "score": 83
+  }
+ ],
+ "review": [
+  {
+   "board": {
+    "ats": "greenhouse",
+    "checked": "2026-12-22",
+    "confidence": 55,
+    "evidence": [
+     "+25 board name 'caladan' is the issuer name minus its last word",
+     "+20 the board calls itself 'Caladan', a partial match",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": "Caladan",
+    "slug": "caladan",
+    "url": "https://boards.greenhouse.io/caladan"
+   },
+   "cik": "2011857",
+   "company": "Caladan Bio Inc.",
+   "filing": {
+    "accession": "0001062993-26-006463",
+    "fields": {
+     "amount_offered": {
+      "text": "11974913",
+      "value": 11974913
+     },
+     "amount_sold": {
+      "text": "11974913",
+      "value": 11974913
+     },
+     "city": {
+      "text": "Brooklyn",
+      "value": "Brooklyn"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-25",
+      "value": "2026-11-25"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Caladan Bio Inc.",
+      "value": "Caladan Bio Inc."
+     },
+     "state": {
+      "text": "NY",
+      "value": "NY"
+     }
+    },
+    "filed": "2026-12-10",
+    "read_at": "2026-12-22T13:06:31Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2011857/000106299326006463/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2011857/000106299326006463/xslFormDX01/primary_doc.xml"
+   },
+   "open_roles": 0,
+   "raised": 11974913
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 55,
+    "evidence": [
+     "+25 board name 'freckle' is the issuer name minus its last word",
+     "+20 a role is located in SAN FRANCISCO, the city on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "freckle",
+    "url": "https://jobs.ashbyhq.com/freckle"
+   },
+   "cik": "1973111",
+   "company": "Freckle.io, Inc.",
+   "filing": {
+    "accession": "0001973111-26-000004",
+    "fields": {
+     "amount_offered": {
+      "text": "6071429",
+      "value": 6071429
+     },
+     "amount_sold": {
+      "text": "2473400",
+      "value": 2473400
+     },
+     "city": {
+      "text": "SAN FRANCISCO",
+      "value": "SAN FRANCISCO"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-23",
+      "value": "2026-11-23"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Freckle.io, Inc.",
+      "value": "Freckle.io, Inc."
+     },
+     "state": {
+      "text": "CA",
+      "value": "CA"
+     }
+    },
+    "filed": "2026-12-08",
+    "read_at": "2026-12-22T13:06:01Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1973111/000197311126000004/xslFormDX01/primary_doc.xml"
+   },
+   "open_roles": 1,
+   "raised": 2473400
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 50,
+    "evidence": [
+     "+50 board name 'vanta' is the whole issuer name"
+    ],
+    "name": null,
+    "slug": "vanta",
+    "url": "https://jobs.ashbyhq.com/vanta"
+   },
+   "cik": "1934145",
+   "company": "Vanta Inc.",
+   "filing": {
+    "accession": "0001934145-26-000002",
+    "fields": {
+     "amount_offered": {
+      "text": "13034466",
+      "value": 13034466
+     },
+     "amount_sold": {
+      "text": "13034466",
+      "value": 13034466
+     },
+     "city": {
+      "text": "SAN FRANCISCO",
+      "value": "SAN FRANCISCO"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-12-01",
+      "value": "2026-12-01"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Vanta Inc.",
+      "value": "Vanta Inc."
+     },
+     "state": {
+      "text": "CA",
+      "value": "CA"
+     }
+    },
+    "filed": "2026-12-17",
+    "read_at": "2026-12-22T13:14:42Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1934145/000193414526000002/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1934145/000193414526000002/xslFormDX01/primary_doc.xml"
+   },
+   "open_roles": 31,
+   "raised": 13034466
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 45,
+    "evidence": [
+     "+25 board name 'vasco' is the issuer name minus its last word",
+     "+20 a role is located in MONTREAL, the city on the filing"
+    ],
+    "name": null,
+    "slug": "vasco",
+    "url": "https://jobs.ashbyhq.com/vasco"
+   },
+   "cik": "2169651",
+   "company": "Vasco HQ Inc.",
+   "filing": {
+    "accession": "0002169651-26-000001",
+    "fields": {
+     "amount_offered": {
+      "text": "3000000",
+      "value": 3000000
+     },
+     "amount_sold": {
+      "text": "3000000",
+      "value": 3000000
+     },
+     "city": {
+      "text": "MONTREAL",
+      "value": "MONTREAL"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-27",
+      "value": "2026-11-27"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Vasco HQ Inc.",
+      "value": "Vasco HQ Inc."
+     },
+     "state": {
+      "text": "A8",
+      "value": "A8"
+     }
+    },
+    "filed": "2026-12-11",
+    "read_at": "2026-12-22T13:07:00Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2169651/000216965126000001/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2169651/000216965126000001/xslFormDX01/primary_doc.xml"
+   },
+   "open_roles": 2,
+   "raised": 3000000
+  }
+ ],
+ "run": {
+  "accounts": 184,
+  "board_errors": 0,
+  "boards_matched": 4,
+  "boards_probed": 55,
+  "boards_review": 1,
+  "date": "2026-12-22",
+  "expired": 0,
+  "filing_unreadable": 0,
+  "filings_kept": 57,
+  "form_d_listed": 652,
+  "held": 4,
+  "indexes_missing": 0,
+  "leads": 3,
+  "offline": false,
+  "roles_closed": 0,
+  "roles_opened": 67,
+  "skipped_fund_name": 374,
+  "skipped_industry": 215,
+  "watching": 7
+ },
+ "watching": [
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 80,
+    "evidence": [
+     "+50 board name 'newlantern' is the whole issuer name",
+     "+20 a role is located in SAN FRANCISCO, the city on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "newlantern",
+    "url": "https://jobs.ashbyhq.com/newlantern"
+   },
+   "cik": "2168958",
+   "company": "New Lantern, Inc.",
+   "filing": {
+    "accession": "0001231919-26-001706",
+    "fields": {
+     "amount_offered": {
+      "text": "55400025",
+      "value": 55400025
+     },
+     "amount_sold": {
+      "text": "55169741",
+      "value": 55169741
+     },
+     "city": {
+      "text": "SAN FRANCISCO",
+      "value": "SAN FRANCISCO"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-20",
+      "value": "2026-11-20"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "New Lantern, Inc.",
+      "value": "New Lantern, Inc."
+     },
+     "state": {
+      "text": "CA",
+      "value": "CA"
+     }
+    },
+    "filed": "2026-12-11",
+    "read_at": "2026-12-22T13:06:56Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2168958/000123191926001706/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2168958/000123191926001706/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 10,
+     "why": "best open role is tier C: Clinical Customer Success Partner"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 22,
+     "why": "Form D filed 11 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 15,
+     "why": "$55,169,741 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 8,
+     "why": "board match scored 80 of 100"
+    }
+   ],
+   "raised": 55169741,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "San Francisco",
+     "read_at": "2026-12-22T13:10:56Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/newlantern",
+     "tier": "C",
+     "title": "Clinical Customer Success Partner",
+     "url": "https://jobs.ashbyhq.com/newlantern/94edb18c-cc6c-4644-a776-ae0771ce6d88"
+    }
+   ],
+   "score": 55
+  },
+  {
+   "board": {
+    "ats": "greenhouse",
+    "checked": "2026-12-22",
+    "confidence": 100,
+    "evidence": [
+     "+50 board name 'tinfoil' is the whole issuer name",
+     "+35 the board calls itself 'Tinfoil', the same name",
+     "+20 a role is located in SAN FRANCISCO, the city on the filing"
+    ],
+    "name": "Tinfoil",
+    "slug": "tinfoil",
+    "url": "https://boards.greenhouse.io/tinfoil"
+   },
+   "cik": "2165334",
+   "company": "Tinfoil, Inc.",
+   "filing": {
+    "accession": "0002165334-26-000001",
+    "fields": {
+     "amount_offered": {
+      "text": "Indefinite",
+      "value": null
+     },
+     "amount_sold": {
+      "text": "12480000",
+      "value": 12480000
+     },
+     "city": {
+      "text": "SAN FRANCISCO",
+      "value": "SAN FRANCISCO"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2024-07-22",
+      "value": "2024-07-22"
+     },
+     "industry": {
+      "text": "Computers",
+      "value": "Computers"
+     },
+     "name": {
+      "text": "Tinfoil, Inc.",
+      "value": "Tinfoil, Inc."
+     },
+     "state": {
+      "text": "CA",
+      "value": "CA"
+     }
+    },
+    "filed": "2026-12-16",
+    "read_at": "2026-12-22T13:07:57Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2165334/000216533426000001/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 10,
+     "why": "best open role is tier C: Founding Account Executive"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 23,
+     "why": "Form D filed 6 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 12,
+     "why": "$12,480,000 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 10,
+     "why": "board match scored 100 of 100"
+    }
+   ],
+   "raised": 12480000,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "San Francisco, CA",
+     "read_at": "2026-12-22T13:13:35Z",
+     "remote": false,
+     "source": "https://boards-api.greenhouse.io/v1/boards/tinfoil/jobs",
+     "tier": "C",
+     "title": "Founding Account Executive",
+     "url": "https://job-boards.greenhouse.io/tinfoil/jobs/4518233009"
+    }
+   ],
+   "score": 55
+  },
+  {
+   "board": {
+    "ats": "lever",
+    "checked": "2026-12-22",
+    "confidence": 80,
+    "evidence": [
+     "+50 board name 'medrhythms' is the whole issuer name",
+     "+20 a role is located in PORTLAND, the city on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "medrhythms",
+    "url": "https://jobs.lever.co/medrhythms"
+   },
+   "cik": "1746125",
+   "company": "MedRhythms, Inc.",
+   "filing": {
+    "accession": "0001746125-26-000004",
+    "fields": {
+     "amount_offered": {
+      "text": "16042571",
+      "value": 16042571
+     },
+     "amount_sold": {
+      "text": "8065177",
+      "value": 8065177
+     },
+     "city": {
+      "text": "PORTLAND",
+      "value": "PORTLAND"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-24",
+      "value": "2026-11-24"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "MedRhythms, Inc.",
+      "value": "MedRhythms, Inc."
+     },
+     "state": {
+      "text": "ME",
+      "value": "ME"
+     }
+    },
+    "filed": "2026-12-08",
+    "read_at": "2026-12-22T13:06:05Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1746125/000174612526000004/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1746125/000174612526000004/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 10,
+     "why": "best open role is tier C: Customer Success Specialist"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 21,
+     "why": "Form D filed 14 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 12,
+     "why": "$8,065,177 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 8,
+     "why": "board match scored 80 of 100"
+    }
+   ],
+   "raised": 8065177,
+   "roles": [
+    {
+     "first_seen": "2026-12-22",
+     "location": "Portland, ME and Hybrid",
+     "read_at": "2026-12-22T13:08:37Z",
+     "remote": false,
+     "source": "https://api.lever.co/v0/postings/medrhythms?mode=json",
+     "tier": "C",
+     "title": "Customer Success Specialist",
+     "url": "https://jobs.lever.co/medrhythms/d69b6a12-5ea8-4b75-8a95-9d6ced4edfc1"
+    }
+   ],
+   "score": 51
+  },
+  {
+   "board": {
+    "ats": "greenhouse",
+    "checked": "2026-12-22",
+    "confidence": 95,
+    "evidence": [
+     "+50 board name 'bicyclehealth' is the whole issuer name",
+     "+35 the board calls itself 'Bicycle Health', the same name",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": "Bicycle Health",
+    "slug": "bicyclehealth",
+    "url": "https://boards.greenhouse.io/bicyclehealth"
+   },
+   "cik": "1812797",
+   "company": "Bicycle Health Inc.",
+   "filing": {
+    "accession": "0001812797-26-000003",
+    "fields": {
+     "amount_offered": {
+      "text": "23968179",
+      "value": 23968179
+     },
+     "amount_sold": {
+      "text": "23968179",
+      "value": 23968179
+     },
+     "city": {
+      "text": "Boston",
+      "value": "Boston"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-18",
+      "value": "2026-11-18"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Bicycle Health Inc.",
+      "value": "Bicycle Health Inc."
+     },
+     "state": {
+      "text": "MA",
+      "value": "MA"
+     }
+    },
+    "filed": "2026-12-11",
+    "read_at": "2026-12-22T13:06:50Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1812797/000181279726000003/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1812797/000181279726000003/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 0,
+     "why": "no matching role"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 22,
+     "why": "Form D filed 11 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 15,
+     "why": "$23,968,179 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 10,
+     "why": "board match scored 95 of 100"
+    }
+   ],
+   "raised": 23968179,
+   "roles": [],
+   "score": 47
+  },
+  {
+   "board": {
+    "ats": "ashby",
+    "checked": "2026-12-22",
+    "confidence": 70,
+    "evidence": [
+     "+50 board name 'bravehealth' is the whole issuer name",
+     "+10 a role is located in FL, the state on the filing",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": null,
+    "slug": "bravehealth",
+    "url": "https://jobs.ashbyhq.com/bravehealth"
+   },
+   "cik": "1951717",
+   "company": "Brave Health, Inc.",
+   "filing": {
+    "accession": "0001493152-26-057372",
+    "fields": {
+     "amount_offered": {
+      "text": "9092142",
+      "value": 9092142
+     },
+     "amount_sold": {
+      "text": "6149219",
+      "value": 6149219
+     },
+     "city": {
+      "text": "MIAMI",
+      "value": "MIAMI"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-10-15",
+      "value": "2026-10-15"
+     },
+     "industry": {
+      "text": "Other Health Care",
+      "value": "Other Health Care"
+     },
+     "name": {
+      "text": "Brave Health, Inc.",
+      "value": "Brave Health, Inc."
+     },
+     "state": {
+      "text": "FL",
+      "value": "FL"
+     }
+    },
+    "filed": "2026-12-18",
+    "read_at": "2026-12-22T13:14:47Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/1951717/000149315226057372/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 0,
+     "why": "no matching role"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 24,
+     "why": "Form D filed 4 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 12,
+     "why": "$6,149,219 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 7,
+     "why": "board match scored 70 of 100"
+    }
+   ],
+   "raised": 6149219,
+   "roles": [],
+   "score": 43
+  },
+  {
+   "board": {
+    "ats": "greenhouse",
+    "checked": "2026-12-22",
+    "confidence": 95,
+    "evidence": [
+     "+50 board name 'veniceai' is the whole issuer name",
+     "+35 the board calls itself 'Venice.ai', the same name",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": "Venice.ai",
+    "slug": "veniceai",
+    "url": "https://boards.greenhouse.io/veniceai"
+   },
+   "cik": "2146344",
+   "company": "Venice.ai",
+   "filing": {
+    "accession": "0002146344-26-000003",
+    "fields": {
+     "amount_offered": {
+      "text": "13334845",
+      "value": 13334845
+     },
+     "amount_sold": {
+      "text": "13334845",
+      "value": 13334845
+     },
+     "city": {
+      "text": "SHERIDAN",
+      "value": "SHERIDAN"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-11-25",
+      "value": "2026-11-25"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Venice.ai",
+      "value": "Venice.ai"
+     },
+     "state": {
+      "text": "WY",
+      "value": "WY"
+     }
+    },
+    "filed": "2026-12-09",
+    "read_at": "2026-12-22T13:06:27Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2146344/000214634426000003/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2146344/000214634426000003/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 0,
+     "why": "no matching role"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 21,
+     "why": "Form D filed 13 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 12,
+     "why": "$13,334,845 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 10,
+     "why": "board match scored 95 of 100"
+    }
+   ],
+   "raised": 13334845,
+   "roles": [],
+   "score": 43
+  },
+  {
+   "board": {
+    "ats": "greenhouse",
+    "checked": "2026-12-22",
+    "confidence": 95,
+    "evidence": [
+     "+50 board name 'dash2dynamics' is the whole issuer name",
+     "+35 the board calls itself 'Dash 2 Dynamics', the same name",
+     "+10 the name is long enough to be distinctive"
+    ],
+    "name": "Dash 2 Dynamics",
+    "slug": "dash2dynamics",
+    "url": "https://boards.greenhouse.io/dash2dynamics"
+   },
+   "cik": "2170238",
+   "company": "Dash 2 Dynamics, Inc.",
+   "filing": {
+    "accession": "0002170238-26-000001",
+    "fields": {
+     "amount_offered": {
+      "text": "3704600",
+      "value": 3704600
+     },
+     "amount_sold": {
+      "text": "1476666",
+      "value": 1476666
+     },
+     "city": {
+      "text": "MCLEAN",
+      "value": "MCLEAN"
+     },
+     "entity_type": {
+      "text": "Corporation",
+      "value": "Corporation"
+     },
+     "first_sale": {
+      "text": "2026-12-03",
+      "value": "2026-12-03"
+     },
+     "industry": {
+      "text": "Other Technology",
+      "value": "Other Technology"
+     },
+     "name": {
+      "text": "Dash 2 Dynamics, Inc.",
+      "value": "Dash 2 Dynamics, Inc."
+     },
+     "state": {
+      "text": "VA",
+      "value": "VA"
+     }
+    },
+    "filed": "2026-12-18",
+    "read_at": "2026-12-22T13:14:50Z",
+    "source": "https://www.sec.gov/Archives/edgar/data/2170238/000217023826000001/primary_doc.xml",
+    "view": "https://www.sec.gov/Archives/edgar/data/2170238/000217023826000001/xslFormDX01/primary_doc.xml"
+   },
+   "parts": [
+    {
+     "dimension": "role fit",
+     "points": 0,
+     "why": "no matching role"
+    },
+    {
+     "dimension": "funding recency",
+     "points": 24,
+     "why": "Form D filed 4 days ago"
+    },
+    {
+     "dimension": "round size",
+     "points": 8,
+     "why": "$1,476,666 on the filing"
+    },
+    {
+     "dimension": "location fit",
+     "points": 0,
+     "why": "no tier A or B role is remote or local"
+    },
+    {
+     "dimension": "match confidence",
+     "points": 10,
+     "why": "board match scored 95 of 100"
+    }
+   ],
+   "raised": 1476666,
+   "roles": [],
+   "score": 42
+  }
+ ]
+}

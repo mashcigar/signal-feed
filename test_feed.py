@@ -74,6 +74,11 @@ class Edgar(unittest.TestCase):
         self.assertIn("Pooled Investment Fund", reason)
 
 
+    def test_small_rounds_are_dropped(self):
+        f = edgar.parse_form_d(FORM_D.replace("12000000", "200000"))
+        self.assertIn("under the floor", edgar.keep(f)[1])
+
+
 class Resolve(unittest.TestCase):
     def test_names_normalize(self):
         self.assertEqual(resolve.tokens("The Acme Company, Inc."), ["acme"])
@@ -126,7 +131,8 @@ class Score(unittest.TestCase):
     def test_role_tiers(self):
         for title, want in [("GTM Engineer", "A"), ("Senior Revenue Operations Manager", "A"),
                             ("Sales Engineer", "B"), ("Marketing Operations Lead", "B"),
-                            ("Account Executive, Mid-Market", "C"), ("Staff Backend Engineer", None), ("GTM Recruiter", None)]:
+                            ("Account Executive, Mid-Market", "C"), ("Staff Backend Engineer", None), ("GTM Recruiter", None),
+                            ("Open Application- Business Operations", None)]:
             self.assertEqual(score.tier(title), want, title)
 
     def test_full_marks(self):

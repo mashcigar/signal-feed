@@ -42,6 +42,9 @@ INDUSTRIES_KEPT = {
     "Other",
 }
 
+# A round smaller than this is left out. Most of them are not companies that are hiring.
+MIN_RAISED = 500_000
+
 # Entity resolution. See resolve.py for how the points are earned.
 MATCH_AT = 70       # at or above: the board is treated as the issuer's
 REVIEW_AT = 40      # between REVIEW_AT and MATCH_AT: held for a person
@@ -77,7 +80,7 @@ ROLE_PATTERNS = {
     ],
 }
 # A recruiter for the go-to-market team is not a go-to-market role.
-ROLE_EXCLUDE = re.compile(r"recruit|\bhrbp\b|talent|people partner|\bintern\b", re.I)
+ROLE_EXCLUDE = re.compile(r"recruit|\bhrbp\b|talent|people partner|open application|general application|\bintern\b", re.I)
 RECENCY_POINTS = 25
 RECENCY_WINDOW_DAYS = 90
 SIZE_BANDS = [(20_000_000, 15), (5_000_000, 12), (1_000_000, 8), (1, 4)]

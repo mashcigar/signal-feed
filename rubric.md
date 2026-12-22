@@ -13,7 +13,8 @@ A company is scored only after three things are true.
 1. It filed a new Form D with the SEC in the last 120 days. A Form D is the notice a company
    files after it sells securities in a private round.
 2. The filing puts it in an industry group I kept (technology, telecommunications, business
-   services and two "other" groups). Investment funds and real estate vehicles are dropped.
+   services and two "other" groups), and the round is $500,000 or more. Investment funds and
+   real estate vehicles are dropped.
 3. A public job board was matched to it with a confidence of 70 or more out of 100.
 
 ## The score, 100 points

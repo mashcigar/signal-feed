@@ -93,6 +93,9 @@ def keep(fields):
         return False, f"industry group is {industry!r}"
     if not fields["name"]["value"]:
         return False, "no issuer name"
+    raised = fields["amount_sold"]["value"] or fields["amount_offered"]["value"] or 0
+    if raised < config.MIN_RAISED:
+        return False, f"raised ${raised:,}, under the floor"
     return True, ""
 
 
