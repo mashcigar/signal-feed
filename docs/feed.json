@@ -3,7 +3,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 80,
     "evidence": [
      "+50 board name 'tutor-intelligence' is the whole issuer name",
@@ -65,8 +65,8 @@
     },
     {
      "dimension": "funding recency",
-     "points": 25,
-     "why": "Form D filed 1 days ago"
+     "points": 24,
+     "why": "Form D filed 2 days ago"
     },
     {
      "dimension": "round size",
@@ -89,7 +89,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "A",
@@ -98,28 +98,8 @@
     },
     {
      "first_seen": "2026-12-22",
-     "location": "Los Angeles, CA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Account Executive",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": false,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Account Executive",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f"
-    },
-    {
-     "first_seen": "2026-12-22",
      "location": "Dallas\u2013Fort Worth, TX",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -129,7 +109,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Atlanta, GA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -139,7 +119,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Chicago, IL",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -149,7 +129,27 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
+     "remote": false,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Los Angeles, CA",
+     "read_at": "2026-12-23T17:57:31Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Account Executive",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Watertown, MA",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -158,38 +158,8 @@
     },
     {
      "first_seen": "2026-12-22",
-     "location": "Los Angeles, CA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Enterprise Sales Director",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/201b48dc-8a4e-4b5b-bf6b-e358d67ece95"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Dallas\u2013Fort Worth, TX",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Enterprise Sales Director",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/437dbc78-2554-4ed9-a2d6-2d57524410ef"
-    },
-    {
-     "first_seen": "2026-12-22",
-     "location": "Atlanta, GA",
-     "read_at": "2026-12-22T13:17:38Z",
-     "remote": true,
-     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
-     "tier": "C",
-     "title": "Enterprise Sales Director",
-     "url": "https://jobs.ashbyhq.com/tutor-intelligence/c6c454c0-0358-4ea3-bb8d-69587ae45129"
-    },
-    {
-     "first_seen": "2026-12-22",
      "location": "Chicago, IL",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -199,7 +169,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -208,8 +178,38 @@
     },
     {
      "first_seen": "2026-12-22",
+     "location": "Los Angeles, CA",
+     "read_at": "2026-12-23T17:57:31Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/201b48dc-8a4e-4b5b-bf6b-e358d67ece95"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Dallas\u2013Fort Worth, TX",
+     "read_at": "2026-12-23T17:57:31Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/437dbc78-2554-4ed9-a2d6-2d57524410ef"
+    },
+    {
+     "first_seen": "2026-12-22",
+     "location": "Atlanta, GA",
+     "read_at": "2026-12-23T17:57:31Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
+     "tier": "C",
+     "title": "Enterprise Sales Director",
+     "url": "https://jobs.ashbyhq.com/tutor-intelligence/c6c454c0-0358-4ea3-bb8d-69587ae45129"
+    },
+    {
+     "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -219,7 +219,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -229,7 +229,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Atlanta, GA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -239,7 +239,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -249,7 +249,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -259,7 +259,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-22T13:17:38Z",
+     "read_at": "2026-12-23T17:57:31Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "tier": "C",
@@ -267,12 +267,12 @@
      "url": "https://jobs.ashbyhq.com/tutor-intelligence/7db52092-04ec-49f7-9859-97fab9f1926b"
     }
    ],
-   "score": 88
+   "score": 87
   },
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 70,
     "evidence": [
      "+50 board name 'forus' is the whole issuer name",
@@ -334,7 +334,7 @@
     {
      "dimension": "funding recency",
      "points": 23,
-     "why": "Form D filed 6 days ago"
+     "why": "Form D filed 7 days ago"
     },
     {
      "dimension": "round size",
@@ -357,7 +357,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "A",
@@ -367,7 +367,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "A",
@@ -377,7 +377,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "A",
@@ -387,7 +387,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -397,7 +397,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -407,7 +407,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -417,7 +417,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -427,7 +427,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -437,7 +437,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -447,7 +447,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -457,7 +457,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -467,7 +467,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -477,7 +477,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -487,7 +487,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -497,7 +497,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -507,7 +507,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -517,7 +517,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -527,7 +527,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-22T13:13:07Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "tier": "C",
@@ -540,7 +540,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 80,
     "evidence": [
      "+50 board name 'code-metal' is the whole issuer name",
@@ -598,12 +598,12 @@
     {
      "dimension": "role fit",
      "points": 25,
-     "why": "best open role is tier B: Forward Deployed Engineer, Modeling & Simulation"
+     "why": "best open role is tier B: Applied AI Engineering Manager"
     },
     {
      "dimension": "funding recency",
-     "points": 25,
-     "why": "Form D filed 1 days ago"
+     "points": 24,
+     "why": "Form D filed 2 days ago"
     },
     {
      "dimension": "round size",
@@ -613,7 +613,7 @@
     {
      "dimension": "location fit",
      "points": 10,
-     "why": "Principal Solutions Architect is remote or local"
+     "why": "Applied AI Engineering Manager is remote or local"
     },
     {
      "dimension": "match confidence",
@@ -624,9 +624,19 @@
    "raised": 64700000,
    "roles": [
     {
+     "first_seen": "2026-12-23",
+     "location": "Boston Hub",
+     "read_at": "2026-12-23T17:57:33Z",
+     "remote": true,
+     "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
+     "tier": "B",
+     "title": "Applied AI Engineering Manager",
+     "url": "https://jobs.ashbyhq.com/code-metal/3b302113-ba60-4d50-bd7a-028783220ade"
+    },
+    {
      "first_seen": "2026-12-22",
      "location": "Virginia",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -636,7 +646,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -646,7 +656,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -656,7 +666,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -666,7 +676,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -676,7 +686,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Detroit, MI",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -686,7 +696,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -696,7 +706,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "B",
@@ -706,7 +716,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -716,7 +726,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -726,7 +736,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -736,7 +746,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -746,7 +756,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -756,7 +766,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -766,7 +776,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -776,7 +786,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -786,7 +796,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -796,7 +806,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-22T13:16:45Z",
+     "read_at": "2026-12-23T17:57:33Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "tier": "C",
@@ -804,14 +814,14 @@
      "url": "https://jobs.ashbyhq.com/code-metal/6f27b46b-b806-41bf-82a6-23fbb5369fa2"
     }
    ],
-   "score": 83
+   "score": 82
   }
  ],
  "review": [
   {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 55,
     "evidence": [
      "+25 board name 'caladan' is the issuer name minus its last word",
@@ -871,7 +881,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 55,
     "evidence": [
      "+25 board name 'freckle' is the issuer name minus its last word",
@@ -931,7 +941,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 50,
     "evidence": [
      "+50 board name 'vanta' is the whole issuer name"
@@ -989,7 +999,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 45,
     "evidence": [
      "+25 board name 'vasco' is the issuer name minus its last word",
@@ -1052,17 +1062,17 @@
   "boards_matched": 0,
   "boards_probed": 0,
   "boards_review": 0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "expired": 0,
   "filing_unreadable": 0,
   "filings_kept": 0,
   "form_d_listed": 0,
   "held": 4,
-  "indexes_missing": 0,
+  "indexes_missing": 1,
   "leads": 3,
   "offline": false,
-  "roles_closed": 0,
-  "roles_opened": 0,
+  "roles_closed": 2,
+  "roles_opened": 2,
   "skipped_fund_name": 0,
   "skipped_industry": 0,
   "watching": 7
@@ -1071,7 +1081,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 80,
     "evidence": [
      "+50 board name 'newlantern' is the whole issuer name",
@@ -1134,7 +1144,7 @@
     {
      "dimension": "funding recency",
      "points": 22,
-     "why": "Form D filed 11 days ago"
+     "why": "Form D filed 12 days ago"
     },
     {
      "dimension": "round size",
@@ -1157,7 +1167,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "San Francisco",
-     "read_at": "2026-12-22T13:10:56Z",
+     "read_at": "2026-12-23T17:57:35Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/newlantern",
      "tier": "C",
@@ -1170,7 +1180,7 @@
   {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 100,
     "evidence": [
      "+50 board name 'tinfoil' is the whole issuer name",
@@ -1233,7 +1243,7 @@
     {
      "dimension": "funding recency",
      "points": 23,
-     "why": "Form D filed 6 days ago"
+     "why": "Form D filed 7 days ago"
     },
     {
      "dimension": "round size",
@@ -1256,7 +1266,7 @@
     {
      "first_seen": "2026-12-22",
      "location": "San Francisco, CA",
-     "read_at": "2026-12-22T13:13:35Z",
+     "read_at": "2026-12-23T17:57:34Z",
      "remote": false,
      "source": "https://boards-api.greenhouse.io/v1/boards/tinfoil/jobs",
      "tier": "C",
@@ -1269,7 +1279,7 @@
   {
    "board": {
     "ats": "lever",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 80,
     "evidence": [
      "+50 board name 'medrhythms' is the whole issuer name",
@@ -1332,7 +1342,7 @@
     {
      "dimension": "funding recency",
      "points": 21,
-     "why": "Form D filed 14 days ago"
+     "why": "Form D filed 15 days ago"
     },
     {
      "dimension": "round size",
@@ -1355,12 +1365,22 @@
     {
      "first_seen": "2026-12-22",
      "location": "Portland, ME and Hybrid",
-     "read_at": "2026-12-22T13:08:37Z",
+     "read_at": "2026-12-23T17:57:30Z",
      "remote": false,
      "source": "https://api.lever.co/v0/postings/medrhythms?mode=json",
      "tier": "C",
      "title": "Customer Success Specialist",
      "url": "https://jobs.lever.co/medrhythms/d69b6a12-5ea8-4b75-8a95-9d6ced4edfc1"
+    },
+    {
+     "first_seen": "2026-12-23",
+     "location": "Portland, ME and Hybrid",
+     "read_at": "2026-12-23T17:57:30Z",
+     "remote": true,
+     "source": "https://api.lever.co/v0/postings/medrhythms?mode=json",
+     "tier": "C",
+     "title": "Inside Sales Representative",
+     "url": "https://jobs.lever.co/medrhythms/ac6514dc-8242-470e-bdf7-42022289fe66"
     }
    ],
    "score": 51
@@ -1368,7 +1388,7 @@
   {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 95,
     "evidence": [
      "+50 board name 'bicyclehealth' is the whole issuer name",
@@ -1431,7 +1451,7 @@
     {
      "dimension": "funding recency",
      "points": 22,
-     "why": "Form D filed 11 days ago"
+     "why": "Form D filed 12 days ago"
     },
     {
      "dimension": "round size",
@@ -1456,7 +1476,7 @@
   {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 70,
     "evidence": [
      "+50 board name 'bravehealth' is the whole issuer name",
@@ -1519,7 +1539,7 @@
     {
      "dimension": "funding recency",
      "points": 24,
-     "why": "Form D filed 4 days ago"
+     "why": "Form D filed 5 days ago"
     },
     {
      "dimension": "round size",
@@ -1544,7 +1564,7 @@
   {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 95,
     "evidence": [
      "+50 board name 'veniceai' is the whole issuer name",
@@ -1607,7 +1627,7 @@
     {
      "dimension": "funding recency",
      "points": 21,
-     "why": "Form D filed 13 days ago"
+     "why": "Form D filed 14 days ago"
     },
     {
      "dimension": "round size",
@@ -1632,7 +1652,7 @@
   {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-22",
+    "checked": "2026-12-23",
     "confidence": 95,
     "evidence": [
      "+50 board name 'dash2dynamics' is the whole issuer name",
@@ -1695,7 +1715,7 @@
     {
      "dimension": "funding recency",
      "points": 24,
-     "why": "Form D filed 4 days ago"
+     "why": "Form D filed 5 days ago"
     },
     {
      "dimension": "round size",
