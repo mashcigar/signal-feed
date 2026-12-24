@@ -631,7 +631,7 @@
   "1746125": {
    "board": {
     "ats": "lever",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 80,
     "evidence": [
      "+50 board name 'medrhythms' is the whole issuer name",
@@ -691,7 +691,7 @@
     "https://jobs.lever.co/medrhythms/ac6514dc-8242-470e-bdf7-42022289fe66": {
      "first_seen": "2026-12-23",
      "location": "Portland, ME and Hybrid",
-     "read_at": "2026-12-23T17:57:30Z",
+     "read_at": "2026-12-24T17:49:39Z",
      "remote": true,
      "source": "https://api.lever.co/v0/postings/medrhythms?mode=json",
      "title": "Inside Sales Representative"
@@ -699,7 +699,7 @@
     "https://jobs.lever.co/medrhythms/d69b6a12-5ea8-4b75-8a95-9d6ced4edfc1": {
      "first_seen": "2026-12-22",
      "location": "Portland, ME and Hybrid",
-     "read_at": "2026-12-23T17:57:30Z",
+     "read_at": "2026-12-24T17:49:39Z",
      "remote": false,
      "source": "https://api.lever.co/v0/postings/medrhythms?mode=json",
      "title": "Customer Success Specialist"
@@ -918,7 +918,7 @@
   "1812797": {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 95,
     "evidence": [
      "+50 board name 'bicyclehealth' is the whole issuer name",
@@ -1396,7 +1396,7 @@
   "1893758": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 80,
     "evidence": [
      "+50 board name 'tutor-intelligence' is the whole issuer name",
@@ -1456,7 +1456,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/201b48dc-8a4e-4b5b-bf6b-e358d67ece95": {
      "first_seen": "2026-12-22",
      "location": "Los Angeles, CA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Enterprise Sales Director"
@@ -1464,7 +1464,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/279ac3d2-c074-4770-a56a-feee7e80288b": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Sales Development Representative (SDR)"
@@ -1472,7 +1472,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/2a71c975-0e18-4a6b-9034-92544373ca8a": {
      "first_seen": "2026-12-22",
      "location": "Los Angeles, CA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Account Executive"
@@ -1480,7 +1480,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/3690432c-6da0-425a-ba48-17c49495929e": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Robotics Product Marketing Lead"
@@ -1488,7 +1488,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/39bceb7b-2b63-48f8-903e-82b47892ca7f": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Account Executive"
@@ -1496,7 +1496,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/437dbc78-2554-4ed9-a2d6-2d57524410ef": {
      "first_seen": "2026-12-22",
      "location": "Dallas\u2013Fort Worth, TX",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Enterprise Sales Director"
@@ -1504,7 +1504,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/5918d3c0-fe80-4b19-a52d-a0ca4689e5a5": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Customer Success Manager"
@@ -1512,7 +1512,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/7db52092-04ec-49f7-9859-97fab9f1926b": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Strategic Growth Lead"
@@ -1520,7 +1520,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/7e5b1747-355c-42a2-b7e5-a3bfca912c21": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "GTM Engineer/Builder"
@@ -1528,7 +1528,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/917d6418-9336-44e3-bff1-40daa924ab82": {
      "first_seen": "2026-12-22",
      "location": "Dallas\u2013Fort Worth, TX",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Account Executive"
@@ -1536,7 +1536,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/97d328af-683f-43fd-81a1-2eec8cfe6da0": {
      "first_seen": "2026-12-22",
      "location": "Atlanta, GA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Account Executive"
@@ -1544,7 +1544,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/a28dfe3a-0f8d-40ea-b502-1c22e97be1ed": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Head of Marketing"
@@ -1552,7 +1552,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/b71c0740-cab6-4ba2-8047-f47f66495c94": {
      "first_seen": "2026-12-22",
      "location": "Atlanta, GA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Sales Development Representative"
@@ -1560,7 +1560,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/bf949eaf-146c-4356-832a-25901f127167": {
      "first_seen": "2026-12-22",
      "location": "Chicago, IL",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Account Executive"
@@ -1568,7 +1568,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/c6c454c0-0358-4ea3-bb8d-69587ae45129": {
      "first_seen": "2026-12-22",
      "location": "Atlanta, GA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Enterprise Sales Director"
@@ -1576,7 +1576,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/ceb44924-2fed-4596-92e7-df80942486b3": {
      "first_seen": "2026-12-22",
      "location": "Chicago, IL",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Enterprise Sales Director"
@@ -1584,7 +1584,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/ed865711-1689-4710-9f3f-a91334c916ad": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Senior Customer Success Manager"
@@ -1592,7 +1592,7 @@
     "https://jobs.ashbyhq.com/tutor-intelligence/f21e1043-b65c-46fe-a3ba-dd1ad35ec3da": {
      "first_seen": "2026-12-22",
      "location": "Watertown, MA",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/tutor-intelligence",
      "title": "Enterprise Sales Director"
@@ -1759,7 +1759,7 @@
   "1934145": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 50,
     "evidence": [
      "+50 board name 'vanta' is the whole issuer name"
@@ -1817,7 +1817,7 @@
     "https://jobs.ashbyhq.com/vanta/00e1dec2-f1a9-40ca-88d2-ff175a63b54d": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Customer Success Manager, Upmarket - EMEA"
@@ -1825,7 +1825,7 @@
     "https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Product Marketing Manager, Technical"
@@ -1833,7 +1833,7 @@
     "https://jobs.ashbyhq.com/vanta/0ab177a8-3ea8-4b91-9a55-bfef435b0cfc": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Senior Account Executive, Mid Market"
@@ -1841,7 +1841,7 @@
     "https://jobs.ashbyhq.com/vanta/157384dc-0060-445c-8bee-ba11a3077e9a": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Solutions Engineer (Upmarket, Pre-Sales) - EMEA"
@@ -1849,7 +1849,7 @@
     "https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Early Stage - UK&I"
@@ -1857,7 +1857,7 @@
     "https://jobs.ashbyhq.com/vanta/362c9919-80c9-4c54-8f38-205b48000840": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Sr Enterprise Account Executive - UK&I"
@@ -1865,7 +1865,7 @@
     "https://jobs.ashbyhq.com/vanta/383e20b0-b2c5-4c4f-9406-46f0a671a7bc": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Solutions Engineer, Mid-Market"
@@ -1873,7 +1873,7 @@
     "https://jobs.ashbyhq.com/vanta/476caa4e-f5f5-4d49-8fd8-c9c6487ef97d": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Manager, Sales - EMEA"
@@ -1881,7 +1881,7 @@
     "https://jobs.ashbyhq.com/vanta/53e5e530-687a-4734-90d0-3a60ae407c19": {
      "first_seen": "2026-12-22",
      "location": "Tokyo, Japan",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive - Japan"
@@ -1889,7 +1889,7 @@
     "https://jobs.ashbyhq.com/vanta/541b3b0c-1c83-4a93-9f9a-b1e8c0ab9fe2": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Manager, Sales - EMEA"
@@ -1897,7 +1897,7 @@
     "https://jobs.ashbyhq.com/vanta/54f9eeea-6a2f-4998-bc6d-b33abd164307": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Senior Solutions Engineer, AI Security (EMEA)"
@@ -1905,7 +1905,7 @@
     "https://jobs.ashbyhq.com/vanta/55f57c1b-7a4b-4fb3-80c7-75f296085de2": {
      "first_seen": "2026-12-22",
      "location": "Tokyo, Japan",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Customer Success Manager - Japan"
@@ -1913,7 +1913,7 @@
     "https://jobs.ashbyhq.com/vanta/70a8c96d-ab5d-4e3e-9ff3-7f45a3147be4": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "GRC Pre-Sales Consultant / Solutions Engineer \u2013 EMEA"
@@ -1921,7 +1921,7 @@
     "https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2": {
      "first_seen": "2026-12-22",
      "location": "Remote - Canada",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Founding Mid Market Account Executive, Canada"
@@ -1929,7 +1929,7 @@
     "https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Early Stage - DACH"
@@ -1937,7 +1937,7 @@
     "https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Business Development Representative, DACH"
@@ -1945,7 +1945,7 @@
     "https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Early Stage - UK&I"
@@ -1953,7 +1953,7 @@
     "https://jobs.ashbyhq.com/vanta/91c73485-5d0c-4272-9643-401ebcfff9d1": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Sr. AI Engineer"
@@ -1961,7 +1961,7 @@
     "https://jobs.ashbyhq.com/vanta/988bc3ad-5136-4b64-88dc-b3c75029d8f9": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Senior Solutions Engineer, AI Security (EMEA)"
@@ -1969,7 +1969,7 @@
     "https://jobs.ashbyhq.com/vanta/99412127-8d8d-4d25-9393-73e4c17deef4": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Head of Enterprise Sales, EMEA"
@@ -1977,7 +1977,7 @@
     "https://jobs.ashbyhq.com/vanta/9bafb795-a5bb-4a68-97c6-d914b64b2e7b": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Senior Solutions Engineer, Enterprise"
@@ -1985,7 +1985,7 @@
     "https://jobs.ashbyhq.com/vanta/a2371f65-5777-47b7-9f4e-bcb260ce70a4": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Solutions Engineer (Upmarket, Pre-Sales) - EMEA"
@@ -1993,7 +1993,7 @@
     "https://jobs.ashbyhq.com/vanta/bb62ef77-e4d4-4930-93b2-da6359730b93": {
      "first_seen": "2026-12-22",
      "location": "Sydney, Australia",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Head of Regional Marketing, APJ"
@@ -2001,7 +2001,7 @@
     "https://jobs.ashbyhq.com/vanta/c6090572-cbca-4b11-810e-127bf0183abf": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Senior GTM Strategy & Operations Manager, Mid-Late Sales Funnel"
@@ -2009,7 +2009,7 @@
     "https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Business Development Representative [German Fluency]"
@@ -2017,7 +2017,7 @@
     "https://jobs.ashbyhq.com/vanta/cecaa30a-37a2-42aa-980e-ca44db8fdb34": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Federal"
@@ -2025,7 +2025,7 @@
     "https://jobs.ashbyhq.com/vanta/d38e7474-2b44-415c-824a-3debb757c9af": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "GRC Pre-Sales Consultant / Solutions Engineer \u2013 EMEA"
@@ -2033,7 +2033,7 @@
     "https://jobs.ashbyhq.com/vanta/ecdf2c04-47a5-4360-a664-4341b9b355ce": {
      "first_seen": "2026-12-22",
      "location": "Dublin, Ireland",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Head of Enterprise Sales, EMEA"
@@ -2041,7 +2041,7 @@
     "https://jobs.ashbyhq.com/vanta/ef741fff-829e-4a9b-bca3-932f414db957": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Enterprise"
@@ -2049,7 +2049,7 @@
     "https://jobs.ashbyhq.com/vanta/f4be1821-a392-47e3-8bfa-385712892f9c": {
      "first_seen": "2026-12-22",
      "location": "London, UK",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Sr Enterprise Account Executive, Upmarket [French]"
@@ -2057,7 +2057,7 @@
     "https://jobs.ashbyhq.com/vanta/ffc75064-fbdc-4cd1-bf0e-a4ace20dce81": {
      "first_seen": "2026-12-22",
      "location": "Remote U.S.",
-     "read_at": "2026-12-23T17:57:31Z",
+     "read_at": "2026-12-24T17:49:40Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vanta",
      "title": "Account Executive, Early Stage"
@@ -2172,7 +2172,7 @@
   "1951717": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 70,
     "evidence": [
      "+50 board name 'bravehealth' is the whole issuer name",
@@ -2494,7 +2494,7 @@
   "1973111": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 55,
     "evidence": [
      "+25 board name 'freckle' is the issuer name minus its last word",
@@ -2554,7 +2554,7 @@
     "https://jobs.ashbyhq.com/freckle/d55824fc-54a3-47a3-8dab-92e6b987c63e": {
      "first_seen": "2026-12-22",
      "location": "San Francisco",
-     "read_at": "2026-12-23T17:57:32Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/freckle",
      "title": "Founding Account Executive"
@@ -2929,7 +2929,7 @@
   "2001452": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 80,
     "evidence": [
      "+50 board name 'code-metal' is the whole issuer name",
@@ -2937,7 +2937,7 @@
      "+10 the name is long enough to be distinctive"
     ],
     "name": null,
-    "open_roles": 47,
+    "open_roles": 48,
     "slug": "code-metal",
     "status": "matched",
     "url": "https://jobs.ashbyhq.com/code-metal"
@@ -2989,7 +2989,7 @@
     "https://jobs.ashbyhq.com/code-metal/019d9f32-7818-401a-a8d5-8fd6ea4a77f0": {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Staff of Solutions Architect"
@@ -2997,7 +2997,7 @@
     "https://jobs.ashbyhq.com/code-metal/0ec68c93-f625-4d6f-b489-c483550c0158": {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Senior Forward Deployed Engineer"
@@ -3005,7 +3005,7 @@
     "https://jobs.ashbyhq.com/code-metal/340da1fb-0098-4c01-99f7-1415237d2f06": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Enterprise Account Executive, Defense"
@@ -3013,7 +3013,7 @@
     "https://jobs.ashbyhq.com/code-metal/3b302113-ba60-4d50-bd7a-028783220ade": {
      "first_seen": "2026-12-23",
      "location": "Boston Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Applied AI Engineering Manager"
@@ -3021,7 +3021,7 @@
     "https://jobs.ashbyhq.com/code-metal/5752bf59-4fc0-4fd6-be72-ac9bae29e5e0": {
      "first_seen": "2026-12-22",
      "location": "Detroit, MI",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Solutions Engineer, Automotive"
@@ -3029,7 +3029,7 @@
     "https://jobs.ashbyhq.com/code-metal/5a0deb24-5f48-49a9-b10d-9964ef90f637": {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Director of Growth - Government"
@@ -3037,7 +3037,7 @@
     "https://jobs.ashbyhq.com/code-metal/63ba3ce6-7169-46dc-a0b0-d099131abc7c": {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Senior Solutions Architect"
@@ -3045,7 +3045,7 @@
     "https://jobs.ashbyhq.com/code-metal/6f27b46b-b806-41bf-82a6-23fbb5369fa2": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Enterprise Account Executive, Networking and Semiconductors"
@@ -3053,7 +3053,7 @@
     "https://jobs.ashbyhq.com/code-metal/7ac6cf7b-8296-47e7-9a42-742b8b46af76": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Enterprise Account Executive, Financial Services"
@@ -3061,7 +3061,7 @@
     "https://jobs.ashbyhq.com/code-metal/9c345df1-fa33-441c-a809-1d6b92707fd0": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Advanced RF Growth Lead"
@@ -3069,7 +3069,7 @@
     "https://jobs.ashbyhq.com/code-metal/a3aacda4-c920-44e3-b609-af7bde574704": {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Director of Growth - USMC"
@@ -3077,7 +3077,7 @@
     "https://jobs.ashbyhq.com/code-metal/a6492a6d-6fcf-4d72-a29e-4c6b3b610056": {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Staff Forward Deployed Engineer"
@@ -3085,7 +3085,7 @@
     "https://jobs.ashbyhq.com/code-metal/c657821e-cde8-4355-9440-b0b252886b13": {
      "first_seen": "2026-12-22",
      "location": "San Francisco Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Principal Solutions Architect"
@@ -3093,7 +3093,7 @@
     "https://jobs.ashbyhq.com/code-metal/ced056fe-3e6e-4030-9154-60f00f7d0a1c": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Enterprise Account Executive, Industrial"
@@ -3101,7 +3101,7 @@
     "https://jobs.ashbyhq.com/code-metal/e1c2a095-3219-41be-aa80-d3909244d1a6": {
      "first_seen": "2026-12-22",
      "location": "Washington DC Office",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Director of Growth - Intelligence Community"
@@ -3109,7 +3109,7 @@
     "https://jobs.ashbyhq.com/code-metal/e859f56c-6033-4568-8a39-1a09b0fe3503": {
      "first_seen": "2026-12-22",
      "location": "Virginia",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Forward Deployed Engineer, Modeling & Simulation"
@@ -3117,7 +3117,7 @@
     "https://jobs.ashbyhq.com/code-metal/f49423d9-0d76-4fa7-a083-9fa166018e3c": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "EVP of Enterprise Sales"
@@ -3125,7 +3125,7 @@
     "https://jobs.ashbyhq.com/code-metal/f7be6e20-d0df-4f53-89b9-709b98731dcc": {
      "first_seen": "2026-12-22",
      "location": "Remote",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Enterprise Account Executive, Medical Devices"
@@ -3133,7 +3133,7 @@
     "https://jobs.ashbyhq.com/code-metal/fc471444-dfef-43df-95a8-ad55d3240a2a": {
      "first_seen": "2026-12-22",
      "location": "Boston Hub",
-     "read_at": "2026-12-23T17:57:33Z",
+     "read_at": "2026-12-24T17:49:41Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/code-metal",
      "title": "Senior Solutions Engineer"
@@ -3248,7 +3248,7 @@
   "2011857": {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 55,
     "evidence": [
      "+25 board name 'caladan' is the issuer name minus its last word",
@@ -4827,7 +4827,7 @@
   "2146344": {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 95,
     "evidence": [
      "+50 board name 'veniceai' is the whole issuer name",
@@ -5617,7 +5617,7 @@
   "2165334": {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 100,
     "evidence": [
      "+50 board name 'tinfoil' is the whole issuer name",
@@ -5677,7 +5677,7 @@
     "https://job-boards.greenhouse.io/tinfoil/jobs/4518233009": {
      "first_seen": "2026-12-22",
      "location": "San Francisco, CA",
-     "read_at": "2026-12-23T17:57:34Z",
+     "read_at": "2026-12-24T17:49:43Z",
      "remote": false,
      "source": "https://boards-api.greenhouse.io/v1/boards/tinfoil/jobs",
      "title": "Founding Account Executive"
@@ -7879,7 +7879,7 @@
   "2168958": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 80,
     "evidence": [
      "+50 board name 'newlantern' is the whole issuer name",
@@ -7939,7 +7939,7 @@
     "https://jobs.ashbyhq.com/newlantern/94edb18c-cc6c-4644-a776-ae0771ce6d88": {
      "first_seen": "2026-12-22",
      "location": "San Francisco",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/newlantern",
      "title": "Clinical Customer Success Partner"
@@ -8054,7 +8054,7 @@
   "2169092": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 70,
     "evidence": [
      "+50 board name 'forus' is the whole issuer name",
@@ -8113,7 +8113,7 @@
     "https://jobs.ashbyhq.com/forus/00cd4808-6d1d-46de-a9ce-5f0b407853bd": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Customer Marketing & Content Lead"
@@ -8121,7 +8121,7 @@
     "https://jobs.ashbyhq.com/forus/04b68d30-df59-47b2-9b5c-48c049216687": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Product Marketing Lead"
@@ -8129,7 +8129,7 @@
     "https://jobs.ashbyhq.com/forus/04f58877-1901-4565-ba48-9f410f4e0f05": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Event & Field Marketing Lead"
@@ -8137,7 +8137,7 @@
     "https://jobs.ashbyhq.com/forus/0638b0dd-4273-483e-9f4b-013134d30aea": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Strategic Finance Business Partner - GTM"
@@ -8145,7 +8145,7 @@
     "https://jobs.ashbyhq.com/forus/0cb5a0db-69be-414a-b50d-d998749db3c1": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Business Development Representative"
@@ -8153,7 +8153,7 @@
     "https://jobs.ashbyhq.com/forus/25d44c17-cc50-4e57-84e8-0094d7e88ee5": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Enterprise Account Executive"
@@ -8161,7 +8161,7 @@
     "https://jobs.ashbyhq.com/forus/27b97f1d-bf9a-4129-bf15-81aae337765b": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Provider Strategy & Partnerships"
@@ -8169,7 +8169,7 @@
     "https://jobs.ashbyhq.com/forus/30f45642-561a-4996-96f3-87733c245db1": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Sales Manager, Provider Growth"
@@ -8177,7 +8177,7 @@
     "https://jobs.ashbyhq.com/forus/3d9521dc-7f31-43d9-ac9a-4e875aa04720": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "GTM Strategy & Revenue Operations"
@@ -8185,7 +8185,7 @@
     "https://jobs.ashbyhq.com/forus/537853d3-3103-45e4-af99-45daf0cedcf6": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Provider Growth GM"
@@ -8193,7 +8193,7 @@
     "https://jobs.ashbyhq.com/forus/53810776-c6c5-416d-baa8-3193c01fa466": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Business Development Manager"
@@ -8201,7 +8201,7 @@
     "https://jobs.ashbyhq.com/forus/67935747-2a73-46cb-8449-b170eb1fb0d4": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Account Executive"
@@ -8209,7 +8209,7 @@
     "https://jobs.ashbyhq.com/forus/8342be01-9ce2-4b20-b4b4-196b80dcd42e": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Software Engineer, Provider Growth"
@@ -8217,7 +8217,7 @@
     "https://jobs.ashbyhq.com/forus/987bb1cf-4c45-4965-90c4-c85a441740cf": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Strategic Partnerships Lead"
@@ -8225,7 +8225,7 @@
     "https://jobs.ashbyhq.com/forus/a1160be4-ef4e-4c2a-8761-0f4813772e15": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Customer Success Manager"
@@ -8233,7 +8233,7 @@
     "https://jobs.ashbyhq.com/forus/b6ce7e81-8527-417a-bb8c-90d65dca4fcf": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Health System Sales Lead"
@@ -8241,7 +8241,7 @@
     "https://jobs.ashbyhq.com/forus/da78b362-5961-40a5-b21e-86958dd199ef": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Revenue Operations Lead"
@@ -8249,7 +8249,7 @@
     "https://jobs.ashbyhq.com/forus/eab09939-a343-4b2f-9428-63c51722e8cd": {
      "first_seen": "2026-12-22",
      "location": "New York office",
-     "read_at": "2026-12-23T17:57:35Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": false,
      "source": "https://api.ashbyhq.com/posting-api/job-board/forus",
      "title": "Clinical Partnerships Lead (Medical Director)"
@@ -8520,7 +8520,7 @@
   "2169651": {
    "board": {
     "ats": "ashby",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 45,
     "evidence": [
      "+25 board name 'vasco' is the issuer name minus its last word",
@@ -8579,7 +8579,7 @@
     "https://jobs.ashbyhq.com/vasco/9253e651-34e9-49f8-8332-f7417496b40e": {
      "first_seen": "2026-12-22",
      "location": "Montreal Office",
-     "read_at": "2026-12-23T17:57:36Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vasco",
      "title": "Account Executive"
@@ -8587,7 +8587,7 @@
     "https://jobs.ashbyhq.com/vasco/de53a16a-c55f-4faa-8220-4d25c3430b64": {
      "first_seen": "2026-12-22",
      "location": "Montreal Office",
-     "read_at": "2026-12-23T17:57:36Z",
+     "read_at": "2026-12-24T17:49:44Z",
      "remote": true,
      "source": "https://api.ashbyhq.com/posting-api/job-board/vasco",
      "title": "RevOps Partner"
@@ -9274,7 +9274,7 @@
   "2170238": {
    "board": {
     "ats": "greenhouse",
-    "checked": "2026-12-23",
+    "checked": "2026-12-24",
     "confidence": 95,
     "evidence": [
      "+50 board name 'dash2dynamics' is the whole issuer name",
